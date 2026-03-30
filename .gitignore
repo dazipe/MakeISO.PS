@@ -1,0 +1,31 @@
+# Deprecated folder
+_deprecated/
+
+# Test output files
+*.iso
+*.log
+
+# Keep source ISOs for tests (if needed, uncomment below)
+# tests/sources/isos/*.iso
+
+# VS Code settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*~
+
+# Windows thumbnails
+Thumbs.db
+Desktop.ini
+
+# PowerShell session files
+*.ps1xml
+
+# Archive files (usually large)
+*.zip
+*.tar
+*.gz
+*.7z
